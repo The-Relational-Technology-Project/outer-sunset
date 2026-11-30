@@ -9,12 +9,13 @@ updates: Whenever a steward puts a project on the board.
 suggested_by: a tool built for the place
   (https://github.com/The-Relational-Technology-Project/send-it)
 suggested: 2026-11-30
-status: new
+status: added
+decision: Added as a Neighborhood API source. Knowy reads its dreams and plans as proposals.
 ---
 
 ## What it is
 
-Projects neighbors have floated on SEND IT!, the Sunset neighborhood kickstarter, in Neighborhood API shape. /dreams lists projects still gathering neighbors (name, description, how many neighbors it needs and by when, ways to get in, link). /plans lists projects that reached their number. /meta describes the feed. Right now it holds five starter ideas marked as samples, with no backing counts.
+Projects neighbors have floated on SEND IT!, the Sunset neighborhood kickstarter, in Neighborhood API shape. /dreams lists projects still gathering neighbors (name, description, how many neighbors it needs and by when, ways to get in, link). /plans lists projects that reached their number. /meta describes the feed. Since this was suggested the board went live: the five starter projects now carry real counts, starting from zero.
 
 ## For stewards
 
