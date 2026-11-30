@@ -24,6 +24,13 @@ resources:
     how_to_use: Browse by category. Show up to one thing.
     source: https://outersunset.us
 
+  - name: SEND IT!
+    what: the Sunset neighborhood kickstarter. A neighbor floats a project and names how many neighbors it takes; others count themselves in, and when enough are in, it goes.
+    url: https://send-it-steel.vercel.app
+    answers: [how do I start something with neighbors, would enough people come, I have an idea for the neighborhood, what are neighbors trying to start, how do I get neighbors behind a project]
+    how_to_use: Float a project and set your number, or count yourself in on one. A steward talks with you before yours goes up. No money moves there.
+    source: https://send-it-steel.vercel.app
+
   - name: Sunset Board
     what: fliers found on poles and boards in the Sunset, logged with dates and places, plus a calendar
     url: https://sunsetboard.org

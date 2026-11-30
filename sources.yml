@@ -79,6 +79,20 @@ sources:
         school_lunch: "https://nawdvulumebqbxmkedzw.supabase.co/functions/v1/get-public-school-lunch?start_after={today}&start_before={today+14}"
         news: "https://nawdvulumebqbxmkedzw.supabase.co/functions/v1/get-public-news?start_after={today-14}&limit=30"
 
+  - id: send-it
+    name: SEND IT!
+    about: 'Projects neighbors have floated on the Sunset neighborhood kickstarter: what each one is, how many neighbors it needs and by when, and how many are in.'
+    url: https://send-it-steel.vercel.app
+    type: api
+    adapter: neighborhood-api
+    refresh: 1h
+    license: CC BY 4.0. Public feed following the Neighborhood API spec; no key needed. Only projects a steward put on the board and whose floater agreed to be listed, with a first name. No contact details, no backer names, no photos.
+    status: live
+    config:
+      endpoints:
+        dreams: https://send-it-steel.vercel.app/dreams
+        plans: https://send-it-steel.vercel.app/plans
+
   - id: sunsetboard
     name: sunsetboard.org
     about: Flyers found on poles and boards around the Sunset, turned into a calendar.
