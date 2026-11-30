@@ -1,0 +1,690 @@
+{
+  "meta": {
+    "api_version": "0.3",
+    "publisher": "outer-sunset-notes",
+    "name": "Dreams from the Sunset Neighborhood Build-a-thon",
+    "about": "Twenty-three dreams neighbors and Tech Week visitors brought to the mic on October 9, 2026 at Sunset Village Music Hall, hosted by Sunset Social Club and the Relational Tech Project. First names as written up on the event page; where a name wasn't caught, \"a neighbor\".",
+    "url": "https://dearcrisis.com/buildathon",
+    "neighborhood": "Outer Sunset, San Francisco",
+    "spec": "https://github.com/The-Relational-Technology-Project/neighborhood-api"
+  },
+  "dreams": [
+    {
+      "id": "drm_buildathon_dog-stations",
+      "name": "Dog stations",
+      "description": "Little dog toilet stations all over the neighborhood: enclosed, well drained, stocked with bags, and cute. Neighbors could host one in a front yard like a little free library.",
+      "category": [
+        "share space and stuff",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Jackie"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_a-big-sign-and-a-bulletin-board",
+      "name": "A big sign and a bulletin board",
+      "description": "A big sign in the right spot that answers two questions: what's going on in the neighborhood, and how do we reach each other. Behind it, a small physical network for getting flyers out, and a big bulletin board.",
+      "category": [
+        "know what's on",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "a neighbor"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_circling",
+      "name": "Circling",
+      "description": "Authentic relating and circling in a small group: slowing down to say what you feel, the story you're making, and what you want right now. Justin offered to teach the language, and spoke up for less tech.",
+      "category": [
+        "meet neighbors",
+        "teach and learn",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Justin"
+      },
+      "seeking": {
+        "summary": "a few people to circle with"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_second-century-books",
+      "name": "Second Century Books",
+      "description": "San Francisco has 44 bookstores and the Outer Sunset has one. Second Century Books starts as one bookshelf in a cafe or gallery, then a second, then a third.",
+      "category": [
+        "music, art and books",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Yongbin"
+      },
+      "seeking": {
+        "summary": "a cafe or gallery for shelf one, and co-conspirators"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_sidewalk-news",
+      "name": "Sidewalk news",
+      "description": "A board that puts community information back on public sidewalks, curated for the Sunset with upcoming events, resources and neighbors' pets. From Good Neighbor Lab, with a prototype in hand. A citywide pilot of 5 to 10 boards is forming.",
+      "category": [
+        "know what's on",
+        "both"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Julia"
+      },
+      "seeking": {
+        "summary": "the right Sunset intersection, and feedback on the prototype"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_hey-there-neighbor",
+      "name": "Hey There Neighbor",
+      "description": "Sign up in about a minute with your location and interests. It shows who nearby shares them, pairs you for 10-minute chats, and spots groups waiting to happen, like 20 neighbors who all love board games. Rosa pictures it in a welcome kit.",
+      "category": [
+        "meet neighbors",
+        "digital"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Rosa"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_welcome-packets-for-new-neighbors",
+      "name": "Welcome packets for new neighbors",
+      "description": "An explicit welcome for people who just moved in: how to get a parking permit, where to walk for groceries, every corner store nearby. By the end of the afternoon a team had a new-neighbor welcome page, launching in the Lower Haight first.",
+      "category": [
+        "meet neighbors",
+        "know what's on",
+        "digital"
+      ],
+      "status": "in_motion",
+      "dreamer": {
+        "name": "a neighbor"
+      },
+      "seeking": {
+        "summary": "a Sunset partner to launch it here"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_a-regular-open-mic",
+      "name": "A regular open mic",
+      "description": "A regular open mic at the music hall, with a songbook: pick a song and play it together. By the end of the afternoon it had a name and a date: Polyphonic, an open mic for music and spoken word, Thursday, December 10 at Sunset Village Music Hall.",
+      "category": [
+        "music, art and books",
+        "analog"
+      ],
+      "status": "in_motion",
+      "dreamer": {
+        "name": "Dominic"
+      },
+      "seeking": {
+        "summary": "local musicians and a regular night"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_a-variety-show-in-the-sunset",
+      "name": "A variety show in the Sunset",
+      "description": "A long-running variety show that has always lived in the Mission comes to the Sunset in February, and then once or twice a year. The rule: performers do something outside their comfort zone.",
+      "category": [
+        "music, art and books",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Vanessa"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_dunes-games",
+      "name": "Dunes games",
+      "description": "Three games, from screen to tactile: a Sunset Dunes arcade cabinet with save-the-dunes messaging, an infinite tabletop word game that many people keep adding to, and matching cards drawn from icons around the Dunes, to hand out to kids.",
+      "category": [
+        "games and play",
+        "both"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "a neighbor"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_scavenger-hunts",
+      "name": "Scavenger hunts",
+      "description": "Thirty scavenger hunts in the past two years, plus a platform for running them: birthday parties, events, and helping others throw their own.",
+      "category": [
+        "games and play",
+        "both"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Jonas"
+      },
+      "seeking": {
+        "summary": "partners to throw hunts with"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_memory-cards",
+      "name": "Memory cards",
+      "description": "A party game where every card is a video: a piece of the neighborhood's history, or a person who meant something to the community. The room watches the winning video together on a shared screen.",
+      "category": [
+        "games and play",
+        "music, art and books",
+        "both"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "a neighbor"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_play-today",
+      "name": "Play today",
+      "description": "Open one view and see every community nearby by day: free martial arts, a soccer game today, volleyball. And the reverse: post what you want to start so others who want the same can join, no gym membership required.",
+      "category": [
+        "know what's on",
+        "meet neighbors",
+        "digital"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "a neighbor"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_art-treasure-maps",
+      "name": "Art treasure maps",
+      "description": "Map the city so artists know where to make, play and present, and neighbors can find art that helps them grieve and imagine. Maybe an app; maybe treasure maps on Muni, BART and buses showing where artists are making things nearby.",
+      "category": [
+        "music, art and books",
+        "know what's on",
+        "both"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Jawno"
+      },
+      "seeking": {
+        "summary": "people to brainstorm and jam with"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_privacy-circle",
+      "name": "Privacy circle",
+      "description": "Small-group gatherings plus one-on-one help with privacy and security, so neighbors cover each other's blind spots instead of everyone alone at home trying to keep up. By the end of the afternoon there was a privacy circle on Signal.",
+      "category": [
+        "teach and learn",
+        "both"
+      ],
+      "status": "in_motion",
+      "dreamer": {
+        "name": "Gina"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_tea-and-kung-fu",
+      "name": "Tea and kung fu",
+      "description": "Weekly tea sessions at rotating locations, with a list of hosts and guests, from the tea and martial arts practitioner behind the pop-up tea house in the room. Kung fu translates to skill, and we all have so many skills.",
+      "category": [
+        "teach and learn",
+        "meet neighbors",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Ethan"
+      },
+      "seeking": {
+        "summary": "tea hosts and fellow tea drinkers"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_play-shops",
+      "name": "Play shops",
+      "description": "Play shops take the work out of healing, with quick practices that bring people out of fight or flight. The idea is to pair that with other people's expertise and co-host sessions.",
+      "category": [
+        "teach and learn",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Vanessa"
+      },
+      "seeking": {
+        "summary": "co-hosts with a skill to share, and places to hold sessions"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_gear-swap",
+      "name": "Gear swap",
+      "description": "Anyone else have 15 surfboards, 20 fins or 20 backpacks in the garage? A neighborhood gear swap, with whatever's left going to an outdoor nonprofit or a mega garage sale that raises money for Sunset Social Club.",
+      "category": [
+        "share space and stuff",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "a neighbor"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_art-parties",
+      "name": "Art parties",
+      "description": "Art shows turned out to be the most social rooms in town, so Q started adding a DJ. The December art party may come to the Sunset.",
+      "category": [
+        "music, art and books",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Q"
+      },
+      "seeking": {
+        "summary": "a Sunset host for 3 to 4 artists in December"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_neighborhood-happenings-on-a-qr-code",
+      "name": "Neighborhood happenings on a QR code",
+      "description": "Not one giant Bay Area calendar, but a listing tied to a place: a QR code on a building that shows what's happening right around it. From KALW Public Media, inspired by outersunset.today.",
+      "category": [
+        "know what's on",
+        "both"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Ben"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_citysync",
+      "name": "CitySync",
+      "description": "A platform to scale collective action: a shared standard that local builders, nonprofits and local governments can plug into to coordinate peer to peer.",
+      "category": [
+        "know what's on",
+        "digital"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Nathan"
+      },
+      "seeking": {
+        "summary": "neighborhood builders with a project to plug in"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_shared-yards",
+      "name": "Shared yards",
+      "description": "The west side is full of backyards their owners or tenants barely use, and full of people with no outdoor space at all. A way for people with a yard to open it to a neighbor, for gardening or whatever they need.",
+      "category": [
+        "share space and stuff",
+        "both"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Meredith"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    },
+    {
+      "id": "drm_buildathon_a-drop-in-third-space",
+      "name": "A drop-in third space",
+      "description": "A drop-in third space that's always there, not only for events. Not a bar built around alcohol, a cafe where everyone sits alone, or a coworking room, but a place where it's welcome to walk up to anyone.",
+      "category": [
+        "share space and stuff",
+        "meet neighbors",
+        "analog"
+      ],
+      "status": "shared",
+      "dreamer": {
+        "name": "Mary"
+      },
+      "shared": {
+        "date": "2026-10-09",
+        "at": "the Sunset Neighborhood Build-a-thon"
+      },
+      "location": {
+        "name": "Outer Sunset, San Francisco",
+        "neighborhood": "Outer Sunset, San Francisco"
+      },
+      "url": "https://dearcrisis.com/buildathon",
+      "source": {
+        "publisher": "dearcrisis.com",
+        "collected_at": "2026-11-30T00:00:00Z",
+        "method": "page",
+        "license": "Shared at a public open mic and written up at dearcrisis.com/buildathon."
+      }
+    }
+  ],
+  "count": 23
+}

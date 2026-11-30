@@ -21,6 +21,7 @@ The code that runs the agent lives in a separate repo, [neighborhood-agent](http
 | `resources.yml` | Systems neighbors already built and can use: the sharing library, the flyer board, the welcome packet | Anyone, by PR |
 | `events/` | One file per committed event, `YYYY-MM-DD-slug.md` with frontmatter | Neighbors via the agent, or by hand |
 | `proposals/` | Open asks from neighbors: a build day, a tool library, a question for stewards | Neighbors via the agent, or by hand |
+| `dreams/` | Dreams shared at gatherings, in Neighborhood API shape | Stewards, by hand |
 | `corrections/` | Merged corrections, dated and attributed. The agent prefers these over anything it fetched | Neighbors via the agent, or by hand |
 | `suggestions/` | Sources neighbors suggested, and what the stewards decided. Knowy shows these but never answers from them | Neighbors via Knowy; stewards set the status |
 | `archive/` | History and field notes, one `##` section per subject with its sources: the eras of the place, its plants and animals and how they live together | Anyone, by PR |
