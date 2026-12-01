@@ -82,7 +82,7 @@ sources:
   - id: send-it
     name: SEND IT!
     about: 'Projects neighbors have floated on the Sunset neighborhood kickstarter: what each one is, how many neighbors it needs and by when, and how many are in.'
-    url: https://send-it-steel.vercel.app
+    url: https://justsendit.here
     type: api
     adapter: neighborhood-api
     refresh: 1h
@@ -90,8 +90,8 @@ sources:
     status: live
     config:
       endpoints:
-        dreams: https://send-it-steel.vercel.app/dreams
-        plans: https://send-it-steel.vercel.app/plans
+        dreams: https://justsendit.here/dreams
+        plans: https://justsendit.here/plans
 
   - id: sunsetboard
     name: sunsetboard.org
