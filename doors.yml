@@ -11,6 +11,9 @@
 #   what         one line on what it's like
 #   how_to_join  the public way in. Only what the group is happy to have shared.
 #   url          the group's page, or where it's listed
+#   chat         the group's own invite link to its group chat (https). Only when its organizers said the link
+#                may be posted openly: an open link lets anyone in. The welcome page shows a "Join the chat"
+#                button for it. Leave it out for a chat that adds people by hand.
 #   ok_to_point  yes only when the group is public or its organizers said Knowy may point people there
 #   confirmed    when, and how (public listing, or which steward checked with the group)
 
