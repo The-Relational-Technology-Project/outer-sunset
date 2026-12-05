@@ -1,0 +1,111 @@
+# The landing page for someone who just arrived: knowy.org/welcome.
+# A neighbor types their cross streets, taps a few bubbles, and gets a short plan: what's on today,
+# tomorrow and this week, how to reach the host on their block, where neighbors hang out, and groups
+# to try. No AI runs on that page; it reads the same notes and calendars Knowy does.
+# Stewards edit this file to change the page. welcome.md is the spirit; this is the settings.
+#
+# Fields
+#   intro          one or two lines under the page's title
+#   first_door     the group every plan names first, by its name in doors.yml
+#   interests      the bubbles. id (short, lowercase), label, size (1 small to 3 big),
+#                  groups (named first; the name as it is in doors.yml or on outersunset.us),
+#                  search (words to look for in groups, resources and this week's events)
+#   hangout_tags   places.yml tags that count as somewhere to hang out
+#   hangout_recs   categories in recs/ to show as "neighbors also spoke well of"
+#   host           how to reach the host on their block. Never a name: the link does the reaching
+#   invitation     the one small thing we ask a new neighbor to consider (from welcome.md)
+#   follow_up      the words next to the "say hello" box. A steward writes one personal note.
+
+intro: Just landed? Tell us your cross streets and tap what sounds like you. You'll get a short plan for your first week, and you can have it emailed to you.
+
+first_door: Sunset Social Club
+
+interests:
+  - id: ocean
+    label: Ocean & surf
+    size: 3
+    groups: [Surf Spots, Beach Clean Up Crews]
+    search: [surf, beach, ocean]
+  - id: kids
+    label: Kids & family
+    size: 3
+    groups: [Outer Village, Outer Dadas, School PTAs]
+    search: [family, storytime, kids]
+  - id: running
+    label: Running & walking
+    size: 2
+    groups: [Sunset Dunes Run Club, Walking Groups]
+    search: [run, walk]
+  - id: gardens
+    label: Gardens & trees
+    size: 2
+    groups: [Coffee in the Garden, Friends of Sunset Dunes, Friends of the Urban Forest]
+    search: [garden, volunteer]
+  - id: food
+    label: Food & markets
+    size: 2
+    groups: [Outer Sunset Farmers' Market, Woods Outbound Community Nights]
+    search: [market, potluck, food]
+  - id: making
+    label: Making things
+    size: 2
+    groups: [Case for Making Workshops]
+    search: [workshop, craft, art]
+  - id: block
+    label: Meeting my block
+    size: 3
+    groups: [The Sunset Wave]
+    search: [block party, neighbors]
+  - id: music
+    label: Music
+    size: 1
+    search: [music, karaoke, concert]
+  - id: books
+    label: Books
+    size: 1
+    groups: [Black Bird Book Clubs and Workshops]
+    search: [book, reading]
+  - id: sharing
+    label: Sharing & mutual aid
+    size: 2
+    groups: [Community Supplies, SF Mutual Aid]
+    search: [sharing, mutual aid]
+  - id: movement
+    label: Yoga & pickleball
+    size: 1
+    groups: [Yogabeach, Pickleball at Sunset Courts]
+    search: [yoga, tai chi, pickleball]
+  - id: civic
+    label: Streets & civic life
+    size: 2
+    groups: [Outer Sunset Neighbors, Sunset Mercantile, Lions Club – SF Parkside / Sunset]
+    search: [safe streets, meeting]
+  - id: dogs
+    label: Dogs
+    size: 1
+    search: [dog]
+  - id: faith
+    label: Faith
+    size: 1
+    groups: [Sunset Church, St. Gabriel's Church, Holy Name of Jesus Parish]
+
+hangout_tags: [coffee, books, library, park, garden, playground, beach, gathering]
+hangout_recs: [Cafes, Places to work or sit, Bars to watch a game]
+
+host:
+  title: A host on your block
+  text: |
+    On Saturday, March 20, 2027, neighbors on blocks all over the Sunset are hosting small gatherings out front. It's called the Sunset Wave.
+
+    Open the map and find your block. A wave means a neighbor there has raised a hand, and you can send them a note; a steward reads it first and passes it on. Hosts' names are never shown, here or there. An open dot means nobody has yet, and it could be you.
+  url: https://thesunsetwave.org/#map
+  link_label: Find my block on the Wave map
+
+invitation:
+  title: One small invitation
+  text: |
+    Coffee and donuts on your block. Pick a weekend morning a week or two out, set up out front for an hour, and put a short note on the ten or so doors closest to you. No permit needed. It is fine if four people come: that is four neighbors whose names you know.
+
+    Knowy can write the note for the doors. Just ask.
+
+follow_up: A neighbor who helps look after Knowy can write to me once to say hello.
