@@ -1,10 +1,14 @@
-# The landing page for someone who just arrived: knowy.org/welcome.
+# The landing page for someone who just arrived: sunsetwelcome.org, a service of the Sunset Social Club.
+# (The same page is at knowy.org/welcome.)
 # A neighbor types their cross streets, taps a few bubbles, and gets a short plan: what's on today,
 # tomorrow and this week, how to reach the host on their block, where neighbors hang out, and groups
 # to try. No AI runs on that page; it reads the same notes and calendars Knowy does.
 # Stewards edit this file to change the page. welcome.md is the spirit; this is the settings.
 #
 # Fields
+#   site           the page's own site: host (the domain pointed at Knowy's server), name, by (who runs it),
+#                  by_url. On that domain the page is the front door, under this name, without Knowy's menu
+#   join           the first step on every plan: join the club. title, text, url, link_label
 #   intro          one or two lines under the page's title
 #   first_door     the group every plan names first, by its name in doors.yml
 #   interests      the bubbles. id (short, lowercase), label, size (1 small to 3 big),
@@ -16,7 +20,21 @@
 #   invitation     the one small thing we ask a new neighbor to consider (from welcome.md)
 #   follow_up      the words next to the "say hello" box. A steward writes one personal note.
 
-intro: Just landed? Tell us your cross streets and tap what sounds like you. You'll get a short plan for your first week, and you can have it emailed to you.
+site:
+  host: [sunsetwelcome.org]
+  name: Sunset Welcome
+  by: Sunset Social Club
+  by_url: https://sunsetsocialclub.org
+  about: A first-week plan for new neighbors in the Outer Sunset, from the Sunset Social Club. Type your cross streets and get what's on, what's special about your block, places to hang out and groups to join.
+
+join:
+  title: Join the Sunset Social Club
+  text: |
+    A free club for anyone who lives in the Sunset or is a friend of it, run by neighbors. Potlucks, workshops, tea and tai chi, and a vision of a Sunset where everyone knows someone on every block. Joining takes an email.
+  url: https://sunsetsocialclub.org/join
+  link_label: Join the club
+
+intro: Just landed? Welcome, from your neighbors at the Sunset Social Club. Tell us your cross streets and tap what sounds like you. You'll get a short plan for your first week, and you can have it emailed to you.
 
 first_door: Sunset Social Club
 
@@ -108,4 +126,4 @@ invitation:
 
     Knowy can write the note for the doors. Just ask.
 
-follow_up: A neighbor who helps look after Knowy can write to me once to say hello.
+follow_up: A neighbor from the Sunset Social Club can write to me once to say hello.
