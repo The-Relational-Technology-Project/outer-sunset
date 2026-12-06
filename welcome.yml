@@ -6,8 +6,9 @@
 # Stewards edit this file to change the page. welcome.md is the spirit; this is the settings.
 #
 # Fields
-#   site           the page's own site: host (the domain pointed at Knowy's server), name, by (who runs it),
-#                  by_url. On that domain the page is the front door, under this name, without Knowy's menu
+#   site           the page's own site: host (the domain pointed at Knowy's server), name, headline, by (who
+#                  runs it), by_url, by_logo (a file in brand/), theme (hex colors, Google font names),
+#                  doodles (the little drawings in the margins). On that domain the page is the front door, under this name, without Knowy's menu
 #   join           the first step on every plan: join the club. title, text, url, link_label
 #   intro          one or two lines under the page's title
 #   first_door     the group every plan names first, by its name in doors.yml
@@ -22,9 +23,30 @@
 
 site:
   host: [welcometothesunset.org]
-  name: Sunset Welcome
+  name: Welcome to the Sunset
+  headline: Welcome to the Sunset!
   by: Sunset Social Club
   by_url: https://sunsetsocialclub.org
+  by_logo: ssc-logo.webp
+  # The look, after the Sunset Wave's vision board: cream paper, ocean blue, a little orange.
+  theme:
+    paper: "#f1e8d3"
+    card: "#fffaf0"
+    ink: "#1d3461"
+    quiet: "#46587f"
+    rule: "#dccfae"
+    accent: "#f08a24"
+    accent_soft: "#fbe3c0"
+    accent_ink: "#1f4fa3"
+    hero_ink: "#1f4fa3"
+    sun: "#ffcf3f"
+    sky_soft: "#dbe8f7"
+    link: "#1f4fa3"
+    sand: "#f7dcc6"
+    line: "#c9b78f"
+    hero_font: Bowlby One
+    body_font: Space Grotesk
+  doodles: [tubeman, coffee, donut, wave, plover, pole, sun, stool, cypress, table]
   about: A first-week plan for new neighbors in the Outer Sunset, from the Sunset Social Club. Type your cross streets and get what's on, what's special about your block, places to hang out and groups to join.
 
 join:

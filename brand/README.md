@@ -9,6 +9,7 @@ The neighborhood robot's look. The site uses whichever of these files exist; wit
 | `favicon.png` | Browser tab icon | 64×64 |
 | `apple-touch-icon.png` | Phone home-screen icon | 180×180 |
 | `icon-512.png` | Home-screen icon on Android, install prompts | 512×512 |
+| `ssc-logo.webp` | The Sunset Social Club's logo, beside the byline on welcometothesunset.org | 480px wide, transparent |
 | `og.jpg` | The preview card when someone shares the link | 1200×630 |
 
 Knowy Plover's logo: a robot named in honor of the western snowy plovers. Colors in the site are taken from it: cream `#fdf8ec`, ink `#322e2b`, amber `#e79d1b`, sky `#8fb6c7`, sand `#f8e6c8`, plover brown `#cdad8d`.
