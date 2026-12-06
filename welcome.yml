@@ -7,7 +7,7 @@
 #
 # Fields
 #   site           the page's own site: host (the domain pointed at Knowy's server), name, headline, by (who
-#                  runs it), by_url, by_logo (a file in brand/), theme (hex colors, Google font names),
+#                  runs it), by_url, by_logo, icon, touch_icon, social_image (files in brand/), theme (hex colors, Google font names),
 #                  doodles (the little drawings in the margins). On that domain the page is the front door, under this name, without Knowy's menu
 #   join           the first step on every plan: join the club. title, text, url, link_label
 #   intro          one or two lines under the page's title
@@ -28,6 +28,9 @@ site:
   by: Sunset Social Club
   by_url: https://sunsetsocialclub.org
   by_logo: ssc-logo.webp
+  icon: welcome-icon.png
+  touch_icon: welcome-touch-icon.png
+  social_image: welcome-og.jpg
   # The look, after the Sunset Wave's vision board: cream paper, ocean blue, a little orange.
   theme:
     paper: "#f1e8d3"
