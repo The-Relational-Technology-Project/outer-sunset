@@ -1,0 +1,60 @@
+# Labels: what travels with each thing the Outer Sunset keeps here.
+#
+# A DRAFT. These are starting words, written so the mechanics can be tried. The labels this
+# neighborhood really uses should come from neighbors talking it through together, and this
+# file should be rewritten when they do.
+#
+# Inspired by Local Contexts (localcontexts.org), where a community writes its own labels for
+# how its knowledge may be seen and used. These are our own labels in our own words. They are
+# not the TK or BC Labels, which belong to Indigenous communities.
+#
+# Each label says:
+#   see          everyone | stewards. "stewards" keeps a memory back: Knowy never uses it.
+#                This repo is public, so a kept-back memory can still be read here. Truly
+#                private things do not belong in this repo.
+#   revisit      when to look again: 1y, 6m, 90d, or never. Counted from the day a memory was
+#                labelled, shared or added.
+#   then         ask: it stays in use and the stewards are told it is due.
+#                let-go: Knowy stops using it that day; a steward then takes the file out.
+#   decides      who decides.
+#   outside_use  what someone outside the neighborhood may do with it.
+#
+# To label one memory, add `label: <id>` to its frontmatter or its entry in a list. To give one
+# memory its own day, add `revisit: YYYY-MM-DD`.
+#
+# Letting go here means Knowy stops using a memory and a steward removes the file. The repo's
+# history still holds the old version. If something must be gone entirely, tell a steward.
+
+# What neighbors share in their own words, and neighbors who offered to be asked, start under
+# "A neighbor's account". Everything else stays unlabelled until neighbors decide otherwise.
+by_folder:
+  knowledge: neighbors-account
+  knowers: neighbors-account
+
+labels:
+  - id: open
+    name: Open
+    means: Public, and meant to travel.
+    see: everyone
+    revisit: never
+    then: ask
+    decides: The stewards.
+    outside_use: Use it with credit to Outer Sunset neighbors.
+
+  - id: neighbors-account
+    name: A neighbor's account
+    means: One neighbor's own words. Theirs first.
+    see: everyone
+    revisit: 1y
+    then: ask
+    decides: The neighbor who shared it, then the stewards.
+    outside_use: Quote it with credit. Ask the stewards before training a model on it.
+
+  - id: for-a-season
+    name: For a season
+    means: True for now. Let it go when its time passes.
+    see: everyone
+    revisit: 6m
+    then: let-go
+    decides: The stewards.
+    outside_use: Read it live. Do not keep a copy.
