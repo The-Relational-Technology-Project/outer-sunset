@@ -29,6 +29,7 @@ The code that runs the agent lives in a separate repo, [neighborhood-agent](http
 | `blocks/` | Block by block: every block's height and when its homes were built, history and geology pinned to corners, and where an archive has an old photograph. Each note names its sources | Anyone, by PR |
 | `knowledge/` | What neighbors shared in their own words: memories, history, answers to each other's questions. Passed on as one neighbor's account | Neighbors via Knowy; stewards review |
 | `knowers/` | Neighbors who offered to be asked: a description and what they know. No names or emails; those are held privately, outside this repo | Neighbors via Knowy; stewards review |
+| `labels.yml` | The neighborhood's own labels for what it keeps: who may see a memory, when to look at it again or let it go, who decides, what people outside may do with it. A draft until neighbors write it together | Stewards |
 | `log/questions.md` | Aggregated question log by topic and week. No names, no message text | The agent, by PR |
 
 ## How to correct the agent
